@@ -8,20 +8,20 @@
 // niiAnnual:  annualised NII used to turn that into a % (quarterly NII × 4), millions
 // cr / crPrior / crUnderlying: P&C combined ratio for the quarter, the year-ago quarter, and ex-cat/underlying, %
 export const HANDBOOK = {
-  asOf: "2026-11-08",
-  nextUpdate: { US: "2027-01-20", CA: "2026-12-05" },
+  asOf: "2026-12-06",
+  nextUpdate: { US: "2027-01-20", CA: "2027-03-07" },
   notes: {
     osfi: "OSFI requires D-SIBs (the Big 6) to hold 11.5% CET1: the 4.5% minimum, 2.5% conservation buffer, 1% D-SIB surcharge and 3.5% Domestic Stability Buffer.",
     us: "US requirements differ by bank (4.5% minimum + stress capital buffer + G-SIB surcharge). Only Citi states its gap to the requirement in its release.",
     nii: "Sensitivities are each bank's own disclosure: Canadian banks report structural (non-trading) NII over 12 months; Bank of America reports vs its forward curve. They are not perfectly comparable.",
   },
   banks: {
-    "RY.TO": { quarter: "Q3 FY26 (Jul 31)", cet1: 13.5, cet1Req: 11.5, niiUp: 373, niiDn: -558, niiAnnual: 8744 * 4, src: "https://www.rbc.com/investor-relations/_assets-custom/pdf/2026q3_report.pdf" },
-    "TD.TO": { quarter: "Q3 FY26 (Jul 31)", cet1: 14.3, cet1Req: 11.5, niiUp: null, niiDn: null, niiAnnual: 9296 * 4, src: "https://www.sec.gov/Archives/edgar/data/0000947263/000156276226000098/ex994.htm" },
-    "BMO.TO": { quarter: "Q3 FY26 (Jul 31)", cet1: 13.0, cet1Req: 11.5, niiUp: 291, niiDn: -318, niiAnnual: 5567 * 4, src: "https://www.sec.gov/Archives/edgar/data/0000927971/000092797126000108/q32026mda.htm" },
-    "BNS.TO": { quarter: "Q3 FY26 (Jul 31)", cet1: 13.1, cet1Req: 11.5, niiUp: null, niiDn: null, niiAnnual: 5866 * 4, src: "https://www.sec.gov/Archives/edgar/data/0000009631/000119312526364091/d143422dex991.htm" },
-    "CM.TO": { quarter: "Q3 FY26 (Jul 31)", cet1: 13.4, cet1Req: 11.5, niiUp: 177, niiDn: -230, niiAnnual: 4507 * 4, src: "https://www.cibc.com/content/dam/cibc-public-assets/about-cibc/investor-relations/pdfs/quarterly-results/2026/q326report-en.pdf" },
-    "NA.TO": { quarter: "Q3 FY26 (Jul 31)", cet1: 13.5, cet1Req: 11.5, niiUp: null, niiDn: null, niiAnnual: 1254 * 4, src: "https://www.nbc.ca/content/dam/bnc/a-propos-de-nous/relations-investisseurs/resultats-trimestriels/2026/comm-q3-2026.pdf" },
+    "RY.TO": { quarter: "Q4 FY26 (Oct 31)", cet1: 13.3, cet1Req: 11.5, niiUp: 399, niiDn: -568, niiAnnual: 9175 * 4, src: "https://www.sec.gov/Archives/edgar/data/1000275/000119312526485878/" },
+    "TD.TO": { quarter: "Q4 FY26 (Oct 31)", cet1: 14.0, cet1Req: 11.5, niiUp: 505, niiDn: -541, niiAnnual: 9461 * 4, src: "https://www.sec.gov/Archives/edgar/data/0000947263/000094726326000100/ex992.htm" },
+    "BMO.TO": { quarter: "Q4 FY26 (Oct 31)", cet1: 13.0, cet1Req: 11.5, niiUp: 170, niiDn: -239, niiAnnual: 5818 * 4, src: "https://www.bmo.com/ir/archive/en/bmo_ENar2026_MDA.pdf" },
+    "BNS.TO": { quarter: "Q4 FY26 (Oct 31)", cet1: 12.7, cet1Req: 11.5, niiUp: 176, niiDn: -160, niiAnnual: 5773 * 4, src: "https://www.sec.gov/Archives/edgar/data/0000009631/000119312526484375/d168818dex992.htm" },
+    "CM.TO": { quarter: "Q4 FY26 (Oct 31)", cet1: 13.2, cet1Req: 11.5, niiUp: 205, niiDn: -244, niiAnnual: 4568 * 4, src: "https://www.cibc.com/content/dam/cibc-public-assets/about-cibc/investor-relations/pdfs/quarterly-results/2026/mda-2026-en.pdf" },
+    "NA.TO": { quarter: "Q4 FY26 (Oct 31)", cet1: 13.2, cet1Req: 11.5, niiUp: 107, niiDn: -78, niiAnnual: 1375 * 4, src: "https://www.nbc.ca/content/dam/bnc/a-propos-de-nous/relations-investisseurs/assemblee-annuelle/2026/annual-report-2026.pdf" },
     JPM: { quarter: "Q3 2026 (Sep 30)", cet1: 13.9, cet1Req: null, niiUp: null, niiDn: null, niiAnnual: 27100 * 4, src: "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2026/3rd-quarter/2b5b9a7e-a968-4985-94ad-5fa949a08d1c.pdf" },
     BAC: { quarter: "Q3 2026 (Sep 30)", cet1: 10.9, cet1Req: null, niiUp: 1400, niiDn: -1900, niiAnnual: 16400 * 4, niiBasis: "vs forward curve", src: "https://d1io3yog0oux5.cloudfront.net/_57b47cfcfa36e60b766b86c879f09ca2/bankofamerica/files/pages/fixed-income/09.30.2026_Fixed_Income_Materials.pdf" },
     C: { quarter: "Q3 2026 (Sep 30)", cet1: 12.8, cet1Req: 11.6, niiUp: null, niiDn: null, niiAnnual: 16982 * 4, cet1Note: "~120 bp above requirement per Citi", src: "https://www.citigroup.com/rcs/citigpa/storage/public/Earnings/Q32026/2026psqtr3rslt.pdf" },

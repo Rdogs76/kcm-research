@@ -404,7 +404,7 @@ export function build(q, det, hist, ctx = {}) {
     s.trading = { ficc: t2.ficc, ficcYoY: t2.ficcYoY, markets: t2.markets, marketsYoY: t2.marketsYoY, eqYoY: t2.eqYoY, driver: t2.driver, src: t2.src, primary: t2.primary, stale: tStale.has(t2.region), moveCorr: s.corr?.["^MOVE"] ?? null, quarter: ctx.trading.quarter };
     const fy = t2.ficcYoY ?? t2.marketsYoY;
     const tw = [];
-    if (fy != null) tw.push(`${t2.ficcYoY != null ? "FICC" : "Global Markets"} revenue ${fy >= 0 ? "+" : ""}${fy}% y/y in ${t2.region === "CA" ? "Q3 FY2026" : "Q3 2026"} (${t2.driver})`);
+    if (fy != null) tw.push(`${t2.ficcYoY != null ? "FICC" : "Global Markets"} revenue ${fy >= 0 ? "+" : ""}${fy}% y/y in ${t2.region === "CA" ? "Q4 FY2026" : "Q3 2026"} (${t2.driver})`);
     if (s.trading.moveCorr != null) tw.push(`Over the past year the stock has ${s.trading.moveCorr > 0.1 ? "tended to rise" : s.trading.moveCorr < -0.1 ? "tended to fall" : "barely moved"} on days rates volatility (MOVE) rose (daily correlation ${s.trading.moveCorr > 0 ? "+" : ""}${s.trading.moveCorr})`);
     if (t2.eqYoY != null) tw.push(`For context, not part of the rates score: equities trading ${t2.eqYoY >= 0 ? "+" : ""}${t2.eqYoY}% y/y`);
     if (s.trading.stale) tw.push("These trading figures are past their next scheduled update; newer results are out");
